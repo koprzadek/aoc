@@ -1,0 +1,12 @@
+[
+  {
+    "arguments": [
+      "/run/current-system/sw/bin/g++",
+      "-c",
+      "-std=c++23",
+      "main.cpp"
+    ],
+    "directory": "/home/kacper/syf/code/aoc/2025/day_01",
+    "file": "/home/kacper/syf/code/aoc/2025/day_01/main.cpp"
+  }
+]
