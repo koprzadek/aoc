@@ -7,10 +7,10 @@ auto count_squares(const auto& forest, const int y, const int x) {
   for (int i = y+1; i < forest.size(); i++) {
     if (forest[i][x] != '#') continue;
 
-    if ((x+(i-y) > forest[0].size()) 
+    if ((x+(i-y) >= forest[0].size()) 
         || forest[i][x+(i-y)] != '#') continue;
 
-    if ((x+(i-y) > forest[0].size()) 
+    if ((x+(i-y) >= forest[0].size()) 
         || forest[y][x+(i-y)] != '#') continue;
 
     count++;
